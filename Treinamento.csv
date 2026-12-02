@@ -1,0 +1,1001 @@
+﻿TreinamentoID;FuncionarioID;Curso;Categoria;Horas;Data;Nota;Concluido
+1;1574;NR-12 - Segurança no Trabalho;Segurança;8;01/01/2024;9;Sim
+2;863;Liderança de Equipes;Liderança;8;23/07/2024;10;Sim
+3;1288;SQL para Análise de Dados;Dados e Tecnologia;8;12/12/2024;8;Sim
+4;1798;Qualidade Automotiva;Qualidade;8;13/12/2023;8;Sim
+5;1063;Gestão de Projetos;Gestão;9;06/08/2023;6;Não
+6;848;Sustentabilidade na Indústria;ESG;3;07/11/2025;6;Não
+7;113;Gestão de Projetos;Gestão;9;23/03/2023;10;Sim
+8;28;LGPD e Segurança da Informação;Compliance;4;22/02/2023;6;Não
+9;1155;Resolução de Problemas - MASP;Qualidade;8;23/05/2025;10;Sim
+10;1209;SQL para Análise de Dados;Dados e Tecnologia;7;03/09/2023;10;Sim
+11;1771;LGPD e Segurança da Informação;Compliance;4;22/06/2024;6;Não
+12;478;Manutenção Preventiva;Manutenção;8;11/06/2023;6;Não
+13;912;Excel para Análise de Dados;Dados e Tecnologia;6;31/10/2024;6;Não
+14;2101;Excel para Análise de Dados;Dados e Tecnologia;7;06/10/2024;8;Sim
+15;158;Liderança de Equipes;Liderança;10;25/07/2023;9;Sim
+16;2287;Power BI - Modelagem de Dados;Dados e Tecnologia;7;17/01/2023;10;Sim
+17;2402;Gestão de Estoques;Logística;6;26/03/2024;8;Sim
+18;767;LGPD e Segurança da Informação;Compliance;3;01/08/2024;9;Sim
+19;364;Compliance Avançado;Compliance;4;14/03/2024;9;Sim
+20;855;Lean Manufacturing;Processos;8;21/03/2023;8;Sim
+21;1078;Gestão de Projetos;Gestão;8;17/02/2025;9;Sim
+22;2173;Lean Manufacturing;Processos;7;06/09/2024;6;Não
+23;1197;LGPD e Segurança da Informação;Compliance;4;30/09/2025;7;Sim
+24;1971;Segurança em Máquinas e Equipamentos;Segurança;5;17/07/2023;8;Sim
+25;1177;Liderança de Equipes;Liderança;7;04/07/2025;10;Sim
+26;1904;NR-12 - Segurança no Trabalho;Segurança;9;21/08/2023;10;Sim
+27;1631;Indicadores de Produção (KPIs);Processos;5;17/09/2025;7;Sim
+28;962;Power BI - Fundamentos;Dados e Tecnologia;6;18/08/2024;10;Sim
+29;882;Liderança de Equipes;Liderança;7;05/05/2023;9;Sim
+30;1685;Gestão de Estoques;Logística;6;24/06/2025;6;Não
+31;1068;Power BI - Modelagem de Dados;Dados e Tecnologia;7;03/07/2024;7;Sim
+32;187;Segurança em Máquinas e Equipamentos;Segurança;6;05/07/2025;6;Não
+33;2345;Lean Manufacturing;Processos;8;27/02/2024;10;Sim
+34;1351;Indicadores de Produção (KPIs);Processos;4;10/02/2023;8;Sim
+35;87;Gestão de Estoques;Logística;6;04/07/2023;10;Sim
+36;2265;Excel para Análise de Dados;Dados e Tecnologia;5;11/04/2023;8;Sim
+37;1484;Sustentabilidade na Indústria;ESG;6;11/02/2024;9;Sim
+38;940;Segurança em Máquinas e Equipamentos;Segurança;6;27/11/2023;10;Sim
+39;1358;Liderança de Equipes;Liderança;7;17/03/2024;6;Não
+40;83;Compliance Avançado;Compliance;4;29/07/2023;8;Sim
+41;1987;Power BI - Modelagem de Dados;Dados e Tecnologia;8;18/11/2023;10;Sim
+42;1013;Power BI - Modelagem de Dados;Dados e Tecnologia;8;11/07/2024;9;Sim
+43;1548;Gestão de Estoques;Logística;7;26/09/2023;8;Sim
+44;314;Excel para Análise de Dados;Dados e Tecnologia;4;30/10/2025;6;Não
+45;1702;Power BI - Fundamentos;Dados e Tecnologia;8;31/01/2023;8;Sim
+46;392;Resolução de Problemas - MASP;Qualidade;7;12/03/2025;10;Sim
+47;2481;Segurança em Máquinas e Equipamentos;Segurança;5;24/10/2024;10;Sim
+48;1880;5S na Prática;Processos;5;24/07/2023;7;Sim
+49;2361;LGPD e Segurança da Informação;Compliance;4;10/02/2025;6;Não
+50;2298;FMEA - Análise de Riscos;Qualidade;8;16/09/2025;6;Não
+51;2185;Compliance Avançado;Compliance;2;15/05/2024;8;Sim
+52;1527;Sustentabilidade na Indústria;ESG;6;10/08/2023;6;Não
+53;2367;Power BI - Fundamentos;Dados e Tecnologia;8;24/03/2025;6;Não
+54;447;Segurança em Máquinas e Equipamentos;Segurança;5;11/11/2024;9;Sim
+55;343;SQL para Análise de Dados;Dados e Tecnologia;9;13/12/2023;10;Sim
+56;344;Indicadores de Produção (KPIs);Processos;6;05/04/2025;6;Não
+57;1940;Compliance Avançado;Compliance;5;21/04/2024;6;Não
+58;1384;Indicadores de Produção (KPIs);Processos;4;16/03/2023;7;Sim
+59;2316;Gestão de Projetos;Gestão;9;12/04/2025;6;Não
+60;2304;LGPD e Segurança da Informação;Compliance;3;20/10/2025;10;Sim
+61;966;NR-12 - Segurança no Trabalho;Segurança;8;02/08/2025;8;Sim
+62;334;SQL para Análise de Dados;Dados e Tecnologia;7;21/05/2025;9;Sim
+63;1539;Indicadores de Produção (KPIs);Processos;5;28/01/2023;8;Sim
+64;1793;SQL para Análise de Dados;Dados e Tecnologia;9;21/03/2023;8;Sim
+65;2029;Lean Manufacturing;Processos;9;24/09/2025;6;Não
+66;38;Segurança em Máquinas e Equipamentos;Segurança;8;29/08/2023;7;Sim
+67;1206;FMEA - Análise de Riscos;Qualidade;7;22/10/2024;8;Sim
+68;580;Segurança em Máquinas e Equipamentos;Segurança;5;23/02/2024;9;Sim
+69;1521;Compliance Avançado;Compliance;3;29/05/2024;10;Sim
+70;555;Lean Manufacturing;Processos;8;28/08/2025;6;Não
+71;1706;Lean Manufacturing;Processos;5;04/11/2023;8;Sim
+72;769;5S na Prática;Processos;5;12/07/2023;8;Sim
+73;1356;SQL para Análise de Dados;Dados e Tecnologia;7;06/05/2023;10;Sim
+74;2291;Qualidade Automotiva;Qualidade;7;07/12/2024;9;Sim
+75;790;FMEA - Análise de Riscos;Qualidade;9;05/08/2024;6;Não
+76;1253;Manutenção Preventiva;Manutenção;6;05/04/2025;7;Sim
+77;2299;Sustentabilidade na Indústria;ESG;5;19/02/2024;7;Sim
+78;1147;Lean Manufacturing;Processos;8;22/06/2024;9;Sim
+79;519;Compliance Avançado;Compliance;3;23/02/2025;7;Sim
+80;1136;Gestão de Projetos;Gestão;10;27/08/2025;6;Não
+81;11;Qualidade Automotiva;Qualidade;10;19/03/2024;7;Sim
+82;676;LGPD e Segurança da Informação;Compliance;5;01/01/2023;7;Sim
+83;214;Indicadores de Produção (KPIs);Processos;4;13/11/2025;8;Sim
+84;1240;Compliance Avançado;Compliance;3;29/08/2023;7;Sim
+85;1611;Gestão de Estoques;Logística;6;28/02/2025;6;Não
+86;1299;Compliance Avançado;Compliance;3;10/06/2023;6;Não
+87;877;Lean Manufacturing;Processos;8;22/07/2024;9;Sim
+88;2008;FMEA - Análise de Riscos;Qualidade;6;04/09/2023;10;Sim
+89;1784;Manutenção Preventiva;Manutenção;9;31/12/2023;7;Sim
+90;1418;Liderança de Equipes;Liderança;8;13/03/2024;8;Sim
+91;783;Gestão de Estoques;Logística;7;05/02/2025;7;Sim
+92;1811;Manutenção Preventiva;Manutenção;9;04/02/2024;7;Sim
+93;1272;NR-12 - Segurança no Trabalho;Segurança;10;12/07/2023;6;Não
+94;54;Gestão de Projetos;Gestão;7;13/07/2024;8;Sim
+95;1127;LGPD e Segurança da Informação;Compliance;5;26/03/2025;10;Sim
+96;235;Resolução de Problemas - MASP;Qualidade;8;04/03/2023;6;Não
+97;1929;Gestão de Projetos;Gestão;7;19/07/2025;8;Sim
+98;2235;SQL para Análise de Dados;Dados e Tecnologia;8;20/03/2023;8;Sim
+99;628;Lean Manufacturing;Processos;10;27/09/2023;9;Sim
+100;1817;Power BI - Modelagem de Dados;Dados e Tecnologia;9;05/10/2024;8;Sim
+101;2229;FMEA - Análise de Riscos;Qualidade;7;02/02/2024;7;Sim
+102;1297;Lean Manufacturing;Processos;7;20/01/2025;10;Sim
+103;1652;Liderança de Equipes;Liderança;10;06/05/2023;6;Não
+104;1093;Excel para Análise de Dados;Dados e Tecnologia;7;20/12/2023;10;Sim
+105;1129;Gestão de Projetos;Gestão;8;11/02/2024;6;Não
+106;14;Segurança em Máquinas e Equipamentos;Segurança;5;14/07/2024;9;Sim
+107;483;NR-12 - Segurança no Trabalho;Segurança;7;12/08/2025;8;Sim
+108;1897;Excel para Análise de Dados;Dados e Tecnologia;5;27/08/2023;10;Sim
+109;748;Excel para Análise de Dados;Dados e Tecnologia;5;16/01/2024;10;Sim
+110;694;Power BI - Fundamentos;Dados e Tecnologia;9;21/03/2024;6;Não
+111;1886;Excel para Análise de Dados;Dados e Tecnologia;5;20/05/2024;6;Não
+112;783;Indicadores de Produção (KPIs);Processos;5;27/09/2024;9;Sim
+113;1176;Lean Manufacturing;Processos;9;25/07/2024;7;Sim
+114;772;FMEA - Análise de Riscos;Qualidade;9;13/02/2024;7;Sim
+115;1209;FMEA - Análise de Riscos;Qualidade;8;19/06/2025;7;Sim
+116;1429;Compliance Avançado;Compliance;5;09/07/2025;9;Sim
+117;699;Power BI - Modelagem de Dados;Dados e Tecnologia;9;28/02/2025;8;Sim
+118;1778;Manutenção Preventiva;Manutenção;9;14/08/2024;9;Sim
+119;2064;Sustentabilidade na Indústria;ESG;5;04/07/2024;8;Sim
+120;1916;FMEA - Análise de Riscos;Qualidade;9;06/03/2023;6;Não
+121;2118;Lean Manufacturing;Processos;9;31/08/2025;10;Sim
+122;1548;Resolução de Problemas - MASP;Qualidade;9;11/03/2023;7;Sim
+123;429;Manutenção Preventiva;Manutenção;9;17/01/2023;6;Não
+124;411;Lean Manufacturing;Processos;9;03/01/2025;9;Sim
+125;1913;Sustentabilidade na Indústria;ESG;4;17/01/2024;6;Não
+126;2432;Resolução de Problemas - MASP;Qualidade;7;09/06/2025;10;Sim
+127;1940;Qualidade Automotiva;Qualidade;8;01/06/2024;9;Sim
+128;1644;Segurança em Máquinas e Equipamentos;Segurança;5;24/03/2023;9;Sim
+129;960;Compliance Avançado;Compliance;2;09/08/2023;6;Não
+130;1642;Resolução de Problemas - MASP;Qualidade;9;28/02/2023;9;Sim
+131;682;Segurança em Máquinas e Equipamentos;Segurança;7;11/02/2024;9;Sim
+132;1365;Power BI - Modelagem de Dados;Dados e Tecnologia;8;05/07/2023;7;Sim
+133;580;Manutenção Preventiva;Manutenção;7;28/07/2025;8;Sim
+134;821;Lean Manufacturing;Processos;9;09/09/2024;7;Sim
+135;757;Qualidade Automotiva;Qualidade;7;21/02/2024;6;Não
+136;2275;Manutenção Preventiva;Manutenção;9;11/01/2023;10;Sim
+137;1412;SQL para Análise de Dados;Dados e Tecnologia;7;22/08/2025;10;Sim
+138;1935;Gestão de Estoques;Logística;6;07/08/2025;8;Sim
+139;393;Gestão de Estoques;Logística;5;21/09/2023;10;Sim
+140;1340;Segurança em Máquinas e Equipamentos;Segurança;8;19/05/2025;6;Não
+141;2188;Excel para Análise de Dados;Dados e Tecnologia;4;11/12/2024;6;Não
+142;909;Gestão de Projetos;Gestão;8;31/12/2023;7;Sim
+143;1512;Manutenção Preventiva;Manutenção;8;27/11/2024;9;Sim
+144;1631;Excel para Análise de Dados;Dados e Tecnologia;6;16/04/2024;8;Sim
+145;770;Power BI - Modelagem de Dados;Dados e Tecnologia;8;08/03/2024;6;Não
+146;737;Liderança de Equipes;Liderança;8;05/11/2023;7;Sim
+147;1585;LGPD e Segurança da Informação;Compliance;4;13/03/2023;6;Não
+148;1632;Compliance Avançado;Compliance;6;06/08/2023;8;Sim
+149;339;Manutenção Preventiva;Manutenção;7;27/07/2023;7;Sim
+150;659;NR-12 - Segurança no Trabalho;Segurança;7;21/09/2023;10;Sim
+151;1573;Comunicação Eficaz;Desenvolvimento Humano;2;24/01/2023;9;Sim
+152;224;Segurança em Máquinas e Equipamentos;Segurança;6;20/05/2025;9;Sim
+153;475;Gestão de Projetos;Gestão;6;11/07/2025;6;Não
+154;2192;Manutenção Preventiva;Manutenção;8;17/08/2023;7;Sim
+155;1737;Sustentabilidade na Indústria;ESG;4;24/02/2025;9;Sim
+156;2418;FMEA - Análise de Riscos;Qualidade;8;09/02/2024;10;Sim
+157;1864;Liderança de Equipes;Liderança;8;10/04/2023;6;Não
+158;1886;Manutenção Preventiva;Manutenção;8;13/04/2023;8;Sim
+159;1513;FMEA - Análise de Riscos;Qualidade;8;21/05/2025;8;Sim
+160;2224;FMEA - Análise de Riscos;Qualidade;9;02/01/2024;9;Sim
+161;1709;Power BI - Fundamentos;Dados e Tecnologia;7;03/07/2025;8;Sim
+162;1464;Power BI - Modelagem de Dados;Dados e Tecnologia;9;22/03/2025;9;Sim
+163;345;Sustentabilidade na Indústria;ESG;4;13/07/2023;6;Não
+164;1126;Manutenção Preventiva;Manutenção;8;27/07/2025;6;Não
+165;1000;Compliance Avançado;Compliance;5;27/07/2025;9;Sim
+166;2496;SQL para Análise de Dados;Dados e Tecnologia;8;21/02/2025;9;Sim
+167;323;NR-12 - Segurança no Trabalho;Segurança;8;10/09/2024;6;Não
+168;1053;Excel para Análise de Dados;Dados e Tecnologia;6;06/06/2025;7;Sim
+169;785;Resolução de Problemas - MASP;Qualidade;9;18/06/2024;8;Sim
+170;999;Power BI - Modelagem de Dados;Dados e Tecnologia;8;05/02/2025;7;Sim
+171;882;Liderança de Equipes;Liderança;8;16/07/2024;10;Sim
+172;188;Gestão de Projetos;Gestão;6;27/03/2025;9;Sim
+173;1168;FMEA - Análise de Riscos;Qualidade;8;11/01/2023;7;Sim
+174;532;FMEA - Análise de Riscos;Qualidade;8;30/06/2024;10;Sim
+175;1304;SQL para Análise de Dados;Dados e Tecnologia;8;29/03/2024;10;Sim
+176;1179;Gestão de Projetos;Gestão;10;01/08/2025;7;Sim
+177;2439;NR-12 - Segurança no Trabalho;Segurança;7;07/03/2025;7;Sim
+178;1310;Manutenção Preventiva;Manutenção;8;29/06/2025;10;Sim
+179;2044;5S na Prática;Processos;4;15/12/2023;8;Sim
+180;2341;Excel para Análise de Dados;Dados e Tecnologia;5;23/09/2025;6;Não
+181;1415;Excel para Análise de Dados;Dados e Tecnologia;6;01/03/2024;9;Sim
+182;1292;Comunicação Eficaz;Desenvolvimento Humano;3;15/08/2025;6;Não
+183;2396;Lean Manufacturing;Processos;7;21/12/2024;6;Não
+184;1163;Sustentabilidade na Indústria;ESG;4;02/10/2025;6;Não
+185;1538;Sustentabilidade na Indústria;ESG;2;27/09/2023;9;Sim
+186;1621;5S na Prática;Processos;6;08/03/2024;8;Sim
+187;2338;Segurança em Máquinas e Equipamentos;Segurança;7;01/01/2024;10;Sim
+188;1643;Sustentabilidade na Indústria;ESG;3;16/04/2025;10;Sim
+189;892;Liderança de Equipes;Liderança;8;25/07/2024;8;Sim
+190;1302;Compliance Avançado;Compliance;5;14/03/2025;8;Sim
+191;1655;LGPD e Segurança da Informação;Compliance;3;08/08/2025;6;Não
+192;728;Gestão de Estoques;Logística;8;13/08/2024;6;Não
+193;1369;Comunicação Eficaz;Desenvolvimento Humano;4;19/12/2023;10;Sim
+194;1713;Liderança de Equipes;Liderança;8;20/04/2025;8;Sim
+195;119;Gestão de Projetos;Gestão;9;04/04/2024;7;Sim
+196;2456;Resolução de Problemas - MASP;Qualidade;9;17/04/2025;9;Sim
+197;1332;Gestão de Projetos;Gestão;9;26/05/2024;6;Não
+198;1517;Power BI - Fundamentos;Dados e Tecnologia;9;08/03/2025;9;Sim
+199;791;Lean Manufacturing;Processos;7;26/07/2025;8;Sim
+200;819;NR-12 - Segurança no Trabalho;Segurança;9;29/09/2023;6;Não
+201;127;5S na Prática;Processos;3;02/08/2025;10;Sim
+202;991;Lean Manufacturing;Processos;8;02/08/2025;9;Sim
+203;456;Gestão de Projetos;Gestão;10;09/11/2024;10;Sim
+204;287;Power BI - Fundamentos;Dados e Tecnologia;6;08/03/2023;6;Não
+205;1665;Compliance Avançado;Compliance;4;20/08/2025;9;Sim
+206;1066;Sustentabilidade na Indústria;ESG;4;05/09/2023;7;Sim
+207;2487;Sustentabilidade na Indústria;ESG;2;18/02/2023;10;Sim
+208;1632;Power BI - Modelagem de Dados;Dados e Tecnologia;9;14/01/2025;6;Não
+209;2096;Comunicação Eficaz;Desenvolvimento Humano;4;27/05/2025;7;Sim
+210;2375;SQL para Análise de Dados;Dados e Tecnologia;8;13/12/2023;6;Não
+211;1392;Indicadores de Produção (KPIs);Processos;4;12/05/2024;9;Sim
+212;304;Comunicação Eficaz;Desenvolvimento Humano;3;03/10/2025;8;Sim
+213;1065;NR-12 - Segurança no Trabalho;Segurança;8;27/08/2024;6;Não
+214;1057;Resolução de Problemas - MASP;Qualidade;7;17/07/2024;8;Sim
+215;574;Indicadores de Produção (KPIs);Processos;6;13/08/2024;8;Sim
+216;1193;Segurança em Máquinas e Equipamentos;Segurança;6;21/11/2023;6;Não
+217;1249;LGPD e Segurança da Informação;Compliance;4;19/06/2025;7;Sim
+218;527;Indicadores de Produção (KPIs);Processos;3;21/08/2024;10;Sim
+219;1054;Qualidade Automotiva;Qualidade;9;27/02/2023;9;Sim
+220;50;FMEA - Análise de Riscos;Qualidade;7;15/01/2025;6;Não
+221;2117;Gestão de Estoques;Logística;6;03/09/2025;9;Sim
+222;639;Resolução de Problemas - MASP;Qualidade;8;23/10/2025;9;Sim
+223;1534;Gestão de Estoques;Logística;5;20/09/2025;6;Não
+224;1983;Gestão de Estoques;Logística;4;30/01/2023;10;Sim
+225;266;NR-12 - Segurança no Trabalho;Segurança;8;05/04/2024;8;Sim
+226;490;5S na Prática;Processos;5;31/12/2024;7;Sim
+227;2333;Power BI - Fundamentos;Dados e Tecnologia;8;12/04/2024;8;Sim
+228;405;NR-12 - Segurança no Trabalho;Segurança;7;05/11/2025;6;Não
+229;2267;Sustentabilidade na Indústria;ESG;4;12/06/2023;10;Sim
+230;1016;Qualidade Automotiva;Qualidade;8;08/06/2024;7;Sim
+231;749;Qualidade Automotiva;Qualidade;8;12/04/2024;9;Sim
+232;2496;FMEA - Análise de Riscos;Qualidade;7;22/07/2024;9;Sim
+233;779;Excel para Análise de Dados;Dados e Tecnologia;6;29/09/2023;7;Sim
+234;2399;Resolução de Problemas - MASP;Qualidade;8;04/09/2025;6;Não
+235;2200;Power BI - Modelagem de Dados;Dados e Tecnologia;8;15/10/2024;8;Sim
+236;1811;Excel para Análise de Dados;Dados e Tecnologia;6;01/09/2025;8;Sim
+237;2222;Resolução de Problemas - MASP;Qualidade;7;16/03/2024;6;Não
+238;1761;SQL para Análise de Dados;Dados e Tecnologia;8;25/06/2025;7;Sim
+239;798;Resolução de Problemas - MASP;Qualidade;9;23/07/2025;7;Sim
+240;1109;LGPD e Segurança da Informação;Compliance;4;28/12/2023;9;Sim
+241;1980;Compliance Avançado;Compliance;5;04/08/2024;9;Sim
+242;1020;NR-12 - Segurança no Trabalho;Segurança;8;17/07/2024;10;Sim
+243;2061;Segurança em Máquinas e Equipamentos;Segurança;7;20/06/2025;10;Sim
+244;27;NR-12 - Segurança no Trabalho;Segurança;9;09/11/2025;8;Sim
+245;669;Lean Manufacturing;Processos;8;15/05/2023;6;Não
+246;1816;NR-12 - Segurança no Trabalho;Segurança;7;10/01/2024;9;Sim
+247;446;Qualidade Automotiva;Qualidade;8;12/03/2024;10;Sim
+248;1933;SQL para Análise de Dados;Dados e Tecnologia;9;06/09/2024;8;Sim
+249;862;Resolução de Problemas - MASP;Qualidade;8;13/11/2023;6;Não
+250;704;Lean Manufacturing;Processos;9;18/11/2023;7;Sim
+251;2116;LGPD e Segurança da Informação;Compliance;4;03/05/2025;6;Não
+252;1934;Segurança em Máquinas e Equipamentos;Segurança;5;29/01/2025;7;Sim
+253;1367;Manutenção Preventiva;Manutenção;7;07/10/2024;10;Sim
+254;1709;Power BI - Fundamentos;Dados e Tecnologia;8;07/04/2025;10;Sim
+255;1675;Manutenção Preventiva;Manutenção;10;14/10/2023;10;Sim
+256;829;5S na Prática;Processos;4;08/06/2024;6;Não
+257;1530;Power BI - Fundamentos;Dados e Tecnologia;7;21/10/2024;8;Sim
+258;817;5S na Prática;Processos;4;27/10/2025;8;Sim
+259;1123;SQL para Análise de Dados;Dados e Tecnologia;8;02/06/2023;6;Não
+260;2429;LGPD e Segurança da Informação;Compliance;5;05/04/2023;6;Não
+261;1598;LGPD e Segurança da Informação;Compliance;4;26/05/2024;9;Sim
+262;416;Power BI - Modelagem de Dados;Dados e Tecnologia;9;02/12/2024;8;Sim
+263;1514;Comunicação Eficaz;Desenvolvimento Humano;4;05/08/2024;10;Sim
+264;1330;Liderança de Equipes;Liderança;8;07/11/2023;6;Não
+265;2416;Segurança em Máquinas e Equipamentos;Segurança;5;14/02/2024;8;Sim
+266;2239;FMEA - Análise de Riscos;Qualidade;8;19/08/2024;8;Sim
+267;576;Excel para Análise de Dados;Dados e Tecnologia;7;04/10/2024;8;Sim
+268;880;Lean Manufacturing;Processos;8;19/10/2024;10;Sim
+269;1888;Manutenção Preventiva;Manutenção;9;13/11/2024;10;Sim
+270;2473;Power BI - Fundamentos;Dados e Tecnologia;11;15/10/2023;10;Sim
+271;1683;Liderança de Equipes;Liderança;9;22/03/2025;8;Sim
+272;247;Compliance Avançado;Compliance;2;03/02/2025;6;Não
+273;1791;Power BI - Modelagem de Dados;Dados e Tecnologia;9;29/10/2025;6;Não
+274;1158;Resolução de Problemas - MASP;Qualidade;7;14/11/2024;10;Sim
+275;310;Resolução de Problemas - MASP;Qualidade;10;08/07/2023;10;Sim
+276;2104;Excel para Análise de Dados;Dados e Tecnologia;6;17/08/2025;7;Sim
+277;782;Excel para Análise de Dados;Dados e Tecnologia;6;01/06/2025;8;Sim
+278;624;NR-12 - Segurança no Trabalho;Segurança;7;30/05/2023;8;Sim
+279;2357;NR-12 - Segurança no Trabalho;Segurança;6;18/07/2025;6;Não
+280;1772;Power BI - Fundamentos;Dados e Tecnologia;8;02/04/2025;6;Não
+281;27;Gestão de Projetos;Gestão;9;09/03/2025;9;Sim
+282;1061;Qualidade Automotiva;Qualidade;8;30/10/2024;9;Sim
+283;821;Resolução de Problemas - MASP;Qualidade;9;27/12/2024;10;Sim
+284;774;Indicadores de Produção (KPIs);Processos;3;27/02/2024;9;Sim
+285;414;Power BI - Fundamentos;Dados e Tecnologia;8;22/03/2023;10;Sim
+286;1342;NR-12 - Segurança no Trabalho;Segurança;7;16/04/2024;6;Não
+287;827;Segurança em Máquinas e Equipamentos;Segurança;5;01/12/2023;10;Sim
+288;890;Manutenção Preventiva;Manutenção;8;25/02/2023;6;Não
+289;1801;SQL para Análise de Dados;Dados e Tecnologia;10;07/02/2025;7;Sim
+290;855;Gestão de Estoques;Logística;6;11/04/2023;6;Não
+291;1636;5S na Prática;Processos;4;26/02/2024;8;Sim
+292;718;Compliance Avançado;Compliance;3;07/09/2023;7;Sim
+293;859;SQL para Análise de Dados;Dados e Tecnologia;8;28/09/2025;8;Sim
+294;1701;5S na Prática;Processos;3;06/03/2024;7;Sim
+295;2077;Manutenção Preventiva;Manutenção;8;05/09/2025;6;Não
+296;30;Gestão de Estoques;Logística;6;10/05/2025;6;Não
+297;410;Manutenção Preventiva;Manutenção;10;08/01/2025;10;Sim
+298;1232;Qualidade Automotiva;Qualidade;7;22/06/2023;9;Sim
+299;1597;LGPD e Segurança da Informação;Compliance;5;02/02/2023;8;Sim
+300;1325;Power BI - Modelagem de Dados;Dados e Tecnologia;8;16/10/2023;6;Não
+301;727;Resolução de Problemas - MASP;Qualidade;8;19/01/2023;9;Sim
+302;160;Power BI - Modelagem de Dados;Dados e Tecnologia;8;05/03/2024;7;Sim
+303;1201;Manutenção Preventiva;Manutenção;8;29/04/2025;9;Sim
+304;2125;Indicadores de Produção (KPIs);Processos;3;07/01/2024;8;Sim
+305;449;Lean Manufacturing;Processos;7;03/03/2023;9;Sim
+306;1087;Gestão de Projetos;Gestão;8;19/10/2024;8;Sim
+307;106;NR-12 - Segurança no Trabalho;Segurança;8;28/02/2023;6;Não
+308;1670;Power BI - Modelagem de Dados;Dados e Tecnologia;8;11/02/2025;10;Sim
+309;2152;Lean Manufacturing;Processos;9;20/11/2023;8;Sim
+310;1720;Excel para Análise de Dados;Dados e Tecnologia;7;19/08/2023;10;Sim
+311;1903;Liderança de Equipes;Liderança;9;20/06/2025;10;Sim
+312;1276;LGPD e Segurança da Informação;Compliance;5;19/08/2025;10;Sim
+313;1053;Indicadores de Produção (KPIs);Processos;3;23/10/2024;6;Não
+314;395;LGPD e Segurança da Informação;Compliance;3;06/10/2025;7;Sim
+315;2340;5S na Prática;Processos;4;15/09/2023;9;Sim
+316;924;Excel para Análise de Dados;Dados e Tecnologia;7;14/07/2023;8;Sim
+317;1157;Gestão de Projetos;Gestão;8;04/08/2023;6;Não
+318;1234;NR-12 - Segurança no Trabalho;Segurança;9;04/08/2025;10;Sim
+319;2130;Compliance Avançado;Compliance;4;30/06/2024;9;Sim
+320;595;Resolução de Problemas - MASP;Qualidade;7;12/03/2023;10;Sim
+321;1578;Power BI - Modelagem de Dados;Dados e Tecnologia;8;10/02/2024;9;Sim
+322;975;Lean Manufacturing;Processos;8;23/03/2025;10;Sim
+323;2344;LGPD e Segurança da Informação;Compliance;4;17/09/2025;7;Sim
+324;2365;Gestão de Estoques;Logística;5;14/07/2025;9;Sim
+325;1857;Gestão de Projetos;Gestão;8;22/06/2024;6;Não
+326;2108;NR-12 - Segurança no Trabalho;Segurança;8;21/11/2024;8;Sim
+327;764;FMEA - Análise de Riscos;Qualidade;8;29/11/2024;6;Não
+328;396;NR-12 - Segurança no Trabalho;Segurança;7;22/06/2024;6;Não
+329;1497;Liderança de Equipes;Liderança;9;22/02/2023;9;Sim
+330;1874;SQL para Análise de Dados;Dados e Tecnologia;8;04/09/2023;7;Sim
+331;1212;Indicadores de Produção (KPIs);Processos;4;12/12/2024;7;Sim
+332;340;Compliance Avançado;Compliance;5;09/01/2024;9;Sim
+333;2093;5S na Prática;Processos;4;18/10/2023;8;Sim
+334;1450;Compliance Avançado;Compliance;3;07/11/2023;9;Sim
+335;2174;Compliance Avançado;Compliance;4;07/04/2023;9;Sim
+336;2175;Lean Manufacturing;Processos;7;05/02/2025;10;Sim
+337;679;Gestão de Projetos;Gestão;9;08/04/2024;6;Não
+338;2498;Liderança de Equipes;Liderança;7;19/02/2024;8;Sim
+339;1642;Segurança em Máquinas e Equipamentos;Segurança;8;09/03/2025;9;Sim
+340;1917;NR-12 - Segurança no Trabalho;Segurança;6;06/10/2023;10;Sim
+341;1229;Power BI - Fundamentos;Dados e Tecnologia;8;03/06/2023;9;Sim
+342;2433;Excel para Análise de Dados;Dados e Tecnologia;7;02/05/2023;9;Sim
+343;575;Indicadores de Produção (KPIs);Processos;5;11/09/2025;8;Sim
+344;994;Gestão de Estoques;Logística;4;23/11/2023;8;Sim
+345;1602;Resolução de Problemas - MASP;Qualidade;8;01/02/2024;9;Sim
+346;1132;Indicadores de Produção (KPIs);Processos;5;02/04/2025;8;Sim
+347;2400;Indicadores de Produção (KPIs);Processos;3;26/02/2024;10;Sim
+348;45;SQL para Análise de Dados;Dados e Tecnologia;9;29/09/2024;7;Sim
+349;2452;LGPD e Segurança da Informação;Compliance;4;20/04/2024;8;Sim
+350;2499;Comunicação Eficaz;Desenvolvimento Humano;3;11/11/2023;6;Não
+351;1399;FMEA - Análise de Riscos;Qualidade;6;25/03/2023;10;Sim
+352;1911;Liderança de Equipes;Liderança;9;11/12/2023;10;Sim
+353;1996;Segurança em Máquinas e Equipamentos;Segurança;6;05/04/2024;9;Sim
+354;2454;Manutenção Preventiva;Manutenção;8;09/05/2024;6;Não
+355;2026;Liderança de Equipes;Liderança;8;13/05/2025;8;Sim
+356;1130;FMEA - Análise de Riscos;Qualidade;8;06/11/2025;6;Não
+357;1030;Manutenção Preventiva;Manutenção;10;20/06/2023;6;Não
+358;2400;LGPD e Segurança da Informação;Compliance;4;29/03/2024;9;Sim
+359;1089;SQL para Análise de Dados;Dados e Tecnologia;6;26/09/2025;6;Não
+360;2126;Gestão de Estoques;Logística;5;28/03/2023;6;Não
+361;2419;SQL para Análise de Dados;Dados e Tecnologia;9;14/07/2023;8;Sim
+362;2474;Liderança de Equipes;Liderança;9;17/03/2025;6;Não
+363;164;Manutenção Preventiva;Manutenção;9;20/06/2025;8;Sim
+364;1634;Liderança de Equipes;Liderança;7;22/02/2023;10;Sim
+365;741;Power BI - Fundamentos;Dados e Tecnologia;10;04/11/2024;10;Sim
+366;1871;FMEA - Análise de Riscos;Qualidade;9;04/01/2025;9;Sim
+367;1410;Manutenção Preventiva;Manutenção;8;24/05/2024;7;Sim
+368;1078;Lean Manufacturing;Processos;10;04/03/2024;10;Sim
+369;2242;NR-12 - Segurança no Trabalho;Segurança;8;01/04/2025;9;Sim
+370;2048;Excel para Análise de Dados;Dados e Tecnologia;4;14/11/2024;10;Sim
+371;2205;Qualidade Automotiva;Qualidade;8;10/10/2024;7;Sim
+372;1664;NR-12 - Segurança no Trabalho;Segurança;8;15/10/2025;7;Sim
+373;1568;5S na Prática;Processos;5;26/06/2024;10;Sim
+374;1794;Manutenção Preventiva;Manutenção;7;23/11/2023;6;Não
+375;1323;Power BI - Fundamentos;Dados e Tecnologia;8;17/08/2023;8;Sim
+376;2296;Segurança em Máquinas e Equipamentos;Segurança;7;31/12/2023;7;Sim
+377;312;5S na Prática;Processos;5;11/07/2023;7;Sim
+378;1658;FMEA - Análise de Riscos;Qualidade;9;26/10/2023;8;Sim
+379;2183;Manutenção Preventiva;Manutenção;9;23/03/2025;9;Sim
+380;1204;Gestão de Projetos;Gestão;9;18/06/2023;6;Não
+381;921;Comunicação Eficaz;Desenvolvimento Humano;4;25/03/2023;9;Sim
+382;108;LGPD e Segurança da Informação;Compliance;5;04/04/2024;8;Sim
+383;897;Qualidade Automotiva;Qualidade;6;07/04/2024;9;Sim
+384;1216;Qualidade Automotiva;Qualidade;9;12/02/2023;7;Sim
+385;1980;Comunicação Eficaz;Desenvolvimento Humano;2;28/04/2025;9;Sim
+386;763;Compliance Avançado;Compliance;3;29/03/2025;9;Sim
+387;1586;FMEA - Análise de Riscos;Qualidade;8;15/01/2025;7;Sim
+388;962;NR-12 - Segurança no Trabalho;Segurança;7;01/01/2025;9;Sim
+389;551;NR-12 - Segurança no Trabalho;Segurança;8;20/05/2024;7;Sim
+390;2079;LGPD e Segurança da Informação;Compliance;3;04/10/2024;9;Sim
+391;2475;Qualidade Automotiva;Qualidade;8;14/12/2024;8;Sim
+392;918;Comunicação Eficaz;Desenvolvimento Humano;3;05/07/2024;9;Sim
+393;218;Comunicação Eficaz;Desenvolvimento Humano;3;15/06/2025;8;Sim
+394;702;Power BI - Fundamentos;Dados e Tecnologia;8;07/07/2025;7;Sim
+395;236;Manutenção Preventiva;Manutenção;8;03/09/2025;9;Sim
+396;268;FMEA - Análise de Riscos;Qualidade;8;31/05/2024;8;Sim
+397;113;Gestão de Projetos;Gestão;6;02/10/2025;6;Não
+398;1624;5S na Prática;Processos;5;14/07/2025;9;Sim
+399;1248;NR-12 - Segurança no Trabalho;Segurança;6;21/04/2024;7;Sim
+400;591;Sustentabilidade na Indústria;ESG;3;06/10/2024;8;Sim
+401;2497;Power BI - Modelagem de Dados;Dados e Tecnologia;7;03/01/2025;9;Sim
+402;261;Compliance Avançado;Compliance;3;27/04/2025;7;Sim
+403;798;Qualidade Automotiva;Qualidade;8;03/01/2024;6;Não
+404;490;NR-12 - Segurança no Trabalho;Segurança;8;02/07/2023;8;Sim
+405;1653;Resolução de Problemas - MASP;Qualidade;8;04/03/2025;9;Sim
+406;1407;Lean Manufacturing;Processos;7;16/07/2023;10;Sim
+407;727;Liderança de Equipes;Liderança;7;31/05/2024;9;Sim
+408;929;Manutenção Preventiva;Manutenção;8;17/06/2023;6;Não
+409;386;Compliance Avançado;Compliance;5;11/06/2024;9;Sim
+410;243;Manutenção Preventiva;Manutenção;8;15/07/2023;9;Sim
+411;2168;Power BI - Fundamentos;Dados e Tecnologia;8;10/01/2023;9;Sim
+412;2327;Resolução de Problemas - MASP;Qualidade;9;06/02/2025;7;Sim
+413;707;5S na Prática;Processos;4;17/10/2025;8;Sim
+414;634;Gestão de Projetos;Gestão;9;05/02/2025;6;Não
+415;1806;Lean Manufacturing;Processos;9;05/11/2025;7;Sim
+416;159;Sustentabilidade na Indústria;ESG;5;04/09/2023;6;Não
+417;1277;Segurança em Máquinas e Equipamentos;Segurança;6;09/08/2023;10;Sim
+418;409;LGPD e Segurança da Informação;Compliance;5;31/01/2024;6;Não
+419;1382;Comunicação Eficaz;Desenvolvimento Humano;5;07/03/2025;6;Não
+420;269;NR-12 - Segurança no Trabalho;Segurança;6;19/05/2024;6;Não
+421;981;LGPD e Segurança da Informação;Compliance;4;21/01/2024;8;Sim
+422;1968;Resolução de Problemas - MASP;Qualidade;8;22/07/2023;6;Não
+423;373;NR-12 - Segurança no Trabalho;Segurança;8;18/03/2025;9;Sim
+424;555;Comunicação Eficaz;Desenvolvimento Humano;3;10/02/2024;7;Sim
+425;1747;Gestão de Estoques;Logística;5;10/06/2025;8;Sim
+426;1317;Sustentabilidade na Indústria;ESG;5;18/09/2025;6;Não
+427;1253;LGPD e Segurança da Informação;Compliance;4;11/08/2024;9;Sim
+428;171;5S na Prática;Processos;2;02/07/2023;6;Não
+429;2407;Resolução de Problemas - MASP;Qualidade;7;22/12/2023;10;Sim
+430;194;Segurança em Máquinas e Equipamentos;Segurança;5;27/02/2025;7;Sim
+431;2203;Power BI - Modelagem de Dados;Dados e Tecnologia;8;07/06/2025;10;Sim
+432;1519;Power BI - Modelagem de Dados;Dados e Tecnologia;7;15/03/2024;8;Sim
+433;761;Qualidade Automotiva;Qualidade;9;17/10/2024;6;Não
+434;64;Power BI - Modelagem de Dados;Dados e Tecnologia;8;20/02/2025;7;Sim
+435;477;Segurança em Máquinas e Equipamentos;Segurança;7;10/01/2023;8;Sim
+436;1355;Lean Manufacturing;Processos;7;09/03/2025;9;Sim
+437;1523;Gestão de Estoques;Logística;7;02/04/2023;8;Sim
+438;1058;Liderança de Equipes;Liderança;9;26/09/2024;10;Sim
+439;1117;Liderança de Equipes;Liderança;7;21/01/2023;8;Sim
+440;777;LGPD e Segurança da Informação;Compliance;5;03/06/2024;7;Sim
+441;1620;Power BI - Modelagem de Dados;Dados e Tecnologia;9;08/07/2025;8;Sim
+442;469;SQL para Análise de Dados;Dados e Tecnologia;9;22/11/2023;8;Sim
+443;2002;Excel para Análise de Dados;Dados e Tecnologia;5;11/01/2024;10;Sim
+444;1632;Segurança em Máquinas e Equipamentos;Segurança;6;09/08/2024;8;Sim
+445;2336;FMEA - Análise de Riscos;Qualidade;8;11/08/2023;7;Sim
+446;828;Excel para Análise de Dados;Dados e Tecnologia;5;16/10/2025;6;Não
+447;2123;Power BI - Modelagem de Dados;Dados e Tecnologia;8;18/08/2025;9;Sim
+448;1590;Lean Manufacturing;Processos;8;21/06/2023;10;Sim
+449;277;Qualidade Automotiva;Qualidade;7;11/06/2025;6;Não
+450;2446;Power BI - Modelagem de Dados;Dados e Tecnologia;7;28/10/2025;9;Sim
+451;775;5S na Prática;Processos;4;13/10/2024;10;Sim
+452;1028;Lean Manufacturing;Processos;8;18/12/2024;9;Sim
+453;232;Gestão de Estoques;Logística;6;17/02/2025;10;Sim
+454;754;5S na Prática;Processos;5;18/11/2024;9;Sim
+455;1798;Power BI - Fundamentos;Dados e Tecnologia;9;21/06/2025;9;Sim
+456;2281;Lean Manufacturing;Processos;8;21/10/2023;10;Sim
+457;1301;Power BI - Modelagem de Dados;Dados e Tecnologia;8;17/08/2023;10;Sim
+458;696;NR-12 - Segurança no Trabalho;Segurança;7;28/01/2025;8;Sim
+459;426;Qualidade Automotiva;Qualidade;7;13/01/2023;10;Sim
+460;2323;SQL para Análise de Dados;Dados e Tecnologia;9;04/04/2024;10;Sim
+461;145;Resolução de Problemas - MASP;Qualidade;10;01/06/2023;6;Não
+462;2341;Gestão de Estoques;Logística;6;01/08/2024;7;Sim
+463;1585;Comunicação Eficaz;Desenvolvimento Humano;3;01/05/2024;10;Sim
+464;1864;LGPD e Segurança da Informação;Compliance;3;10/11/2023;7;Sim
+465;1476;Qualidade Automotiva;Qualidade;8;23/10/2023;7;Sim
+466;1592;FMEA - Análise de Riscos;Qualidade;10;25/11/2023;10;Sim
+467;86;Liderança de Equipes;Liderança;9;06/09/2024;6;Não
+468;2218;Qualidade Automotiva;Qualidade;9;03/04/2025;9;Sim
+469;1446;5S na Prática;Processos;3;11/04/2025;6;Não
+470;1819;Gestão de Estoques;Logística;6;07/08/2025;7;Sim
+471;1336;Gestão de Estoques;Logística;6;30/09/2023;9;Sim
+472;783;Resolução de Problemas - MASP;Qualidade;7;03/02/2024;10;Sim
+473;1489;Comunicação Eficaz;Desenvolvimento Humano;3;16/04/2025;9;Sim
+474;1927;SQL para Análise de Dados;Dados e Tecnologia;9;15/07/2025;6;Não
+475;1689;Power BI - Modelagem de Dados;Dados e Tecnologia;8;13/02/2024;8;Sim
+476;1575;Compliance Avançado;Compliance;5;03/06/2025;10;Sim
+477;1815;Power BI - Fundamentos;Dados e Tecnologia;7;27/02/2024;9;Sim
+478;2308;Indicadores de Produção (KPIs);Processos;5;03/04/2025;10;Sim
+479;811;Indicadores de Produção (KPIs);Processos;4;22/04/2025;8;Sim
+480;1994;NR-12 - Segurança no Trabalho;Segurança;9;14/03/2023;7;Sim
+481;268;Excel para Análise de Dados;Dados e Tecnologia;8;13/02/2023;8;Sim
+482;369;NR-12 - Segurança no Trabalho;Segurança;8;31/12/2024;6;Não
+483;617;5S na Prática;Processos;5;21/09/2024;6;Não
+484;2390;Comunicação Eficaz;Desenvolvimento Humano;3;30/08/2025;7;Sim
+485;718;Segurança em Máquinas e Equipamentos;Segurança;7;13/09/2024;10;Sim
+486;623;Lean Manufacturing;Processos;9;30/04/2025;7;Sim
+487;1679;Lean Manufacturing;Processos;8;19/08/2025;8;Sim
+488;1022;SQL para Análise de Dados;Dados e Tecnologia;7;28/10/2023;7;Sim
+489;398;Power BI - Modelagem de Dados;Dados e Tecnologia;9;05/10/2023;7;Sim
+490;82;Resolução de Problemas - MASP;Qualidade;7;12/01/2025;6;Não
+491;2396;Resolução de Problemas - MASP;Qualidade;8;08/01/2024;7;Sim
+492;2322;Manutenção Preventiva;Manutenção;8;26/11/2024;6;Não
+493;1516;Excel para Análise de Dados;Dados e Tecnologia;7;29/12/2023;6;Não
+494;613;SQL para Análise de Dados;Dados e Tecnologia;9;08/02/2024;7;Sim
+495;1314;Segurança em Máquinas e Equipamentos;Segurança;4;20/06/2023;7;Sim
+496;2418;Liderança de Equipes;Liderança;10;13/12/2023;10;Sim
+497;1036;5S na Prática;Processos;6;27/07/2024;9;Sim
+498;1305;Lean Manufacturing;Processos;8;17/04/2023;10;Sim
+499;1256;FMEA - Análise de Riscos;Qualidade;9;08/07/2025;7;Sim
+500;1877;Excel para Análise de Dados;Dados e Tecnologia;6;12/11/2024;8;Sim
+501;536;Gestão de Projetos;Gestão;8;22/01/2023;6;Não
+502;1926;Gestão de Estoques;Logística;6;06/03/2025;7;Sim
+503;1108;Gestão de Estoques;Logística;5;18/11/2024;8;Sim
+504;1739;Liderança de Equipes;Liderança;9;01/12/2024;8;Sim
+505;1419;FMEA - Análise de Riscos;Qualidade;7;31/01/2024;7;Sim
+506;348;NR-12 - Segurança no Trabalho;Segurança;8;08/11/2025;6;Não
+507;95;Indicadores de Produção (KPIs);Processos;4;08/08/2023;9;Sim
+508;2343;Qualidade Automotiva;Qualidade;9;28/06/2023;6;Não
+509;40;Power BI - Fundamentos;Dados e Tecnologia;9;29/11/2024;8;Sim
+510;1888;NR-12 - Segurança no Trabalho;Segurança;7;05/08/2023;9;Sim
+511;231;Indicadores de Produção (KPIs);Processos;6;13/02/2024;9;Sim
+512;376;Power BI - Fundamentos;Dados e Tecnologia;7;05/06/2025;6;Não
+513;955;5S na Prática;Processos;4;13/04/2023;9;Sim
+514;790;LGPD e Segurança da Informação;Compliance;3;09/02/2024;7;Sim
+515;2029;Gestão de Projetos;Gestão;6;17/01/2024;7;Sim
+516;251;Comunicação Eficaz;Desenvolvimento Humano;4;14/01/2024;10;Sim
+517;326;Lean Manufacturing;Processos;8;09/02/2024;9;Sim
+518;776;SQL para Análise de Dados;Dados e Tecnologia;10;05/06/2023;9;Sim
+519;1317;Qualidade Automotiva;Qualidade;6;29/11/2023;8;Sim
+520;1689;Compliance Avançado;Compliance;5;07/08/2024;8;Sim
+521;1028;Manutenção Preventiva;Manutenção;7;08/05/2024;7;Sim
+522;1031;Segurança em Máquinas e Equipamentos;Segurança;6;27/11/2023;9;Sim
+523;258;LGPD e Segurança da Informação;Compliance;4;05/12/2024;7;Sim
+524;1762;Excel para Análise de Dados;Dados e Tecnologia;6;02/07/2025;9;Sim
+525;362;NR-12 - Segurança no Trabalho;Segurança;8;10/01/2025;9;Sim
+526;2332;FMEA - Análise de Riscos;Qualidade;7;15/10/2024;9;Sim
+527;1968;Manutenção Preventiva;Manutenção;8;20/10/2025;8;Sim
+528;780;Qualidade Automotiva;Qualidade;9;16/12/2023;7;Sim
+529;1446;Liderança de Equipes;Liderança;9;10/08/2025;8;Sim
+530;1652;Comunicação Eficaz;Desenvolvimento Humano;3;09/08/2025;9;Sim
+531;582;Gestão de Estoques;Logística;8;09/05/2025;6;Não
+532;1563;Indicadores de Produção (KPIs);Processos;3;29/03/2025;8;Sim
+533;1780;Lean Manufacturing;Processos;7;06/11/2023;7;Sim
+534;1603;LGPD e Segurança da Informação;Compliance;4;03/11/2023;8;Sim
+535;811;Power BI - Fundamentos;Dados e Tecnologia;7;15/10/2025;7;Sim
+536;2251;FMEA - Análise de Riscos;Qualidade;9;11/04/2024;9;Sim
+537;2486;LGPD e Segurança da Informação;Compliance;2;05/06/2025;6;Não
+538;245;Manutenção Preventiva;Manutenção;9;06/08/2023;7;Sim
+539;1325;LGPD e Segurança da Informação;Compliance;5;15/08/2024;10;Sim
+540;887;Liderança de Equipes;Liderança;9;01/10/2025;8;Sim
+541;1262;Lean Manufacturing;Processos;7;24/11/2024;9;Sim
+542;500;Gestão de Projetos;Gestão;7;23/09/2023;8;Sim
+543;1398;Manutenção Preventiva;Manutenção;6;20/09/2023;8;Sim
+544;1832;Manutenção Preventiva;Manutenção;10;04/05/2025;6;Não
+545;1337;Qualidade Automotiva;Qualidade;7;02/10/2024;8;Sim
+546;1150;Sustentabilidade na Indústria;ESG;2;28/11/2024;10;Sim
+547;1357;5S na Prática;Processos;6;18/09/2023;6;Não
+548;938;Resolução de Problemas - MASP;Qualidade;8;30/04/2024;10;Sim
+549;1021;LGPD e Segurança da Informação;Compliance;5;20/08/2025;8;Sim
+550;1574;Indicadores de Produção (KPIs);Processos;3;20/10/2024;10;Sim
+551;2011;Comunicação Eficaz;Desenvolvimento Humano;5;28/06/2024;8;Sim
+552;1132;Indicadores de Produção (KPIs);Processos;4;15/01/2025;9;Sim
+553;242;LGPD e Segurança da Informação;Compliance;4;20/05/2024;8;Sim
+554;1977;Sustentabilidade na Indústria;ESG;4;27/10/2023;9;Sim
+555;1311;LGPD e Segurança da Informação;Compliance;3;05/10/2024;9;Sim
+556;771;Gestão de Projetos;Gestão;7;04/09/2023;10;Sim
+557;249;5S na Prática;Processos;4;29/10/2025;10;Sim
+558;45;Segurança em Máquinas e Equipamentos;Segurança;8;18/06/2024;6;Não
+559;1213;Power BI - Fundamentos;Dados e Tecnologia;7;01/03/2023;6;Não
+560;1905;Indicadores de Produção (KPIs);Processos;3;03/07/2025;9;Sim
+561;2275;Lean Manufacturing;Processos;8;28/06/2025;7;Sim
+562;1131;5S na Prática;Processos;4;17/07/2025;7;Sim
+563;2403;Indicadores de Produção (KPIs);Processos;4;23/10/2024;8;Sim
+564;2264;LGPD e Segurança da Informação;Compliance;4;25/01/2025;9;Sim
+565;1537;Sustentabilidade na Indústria;ESG;3;22/02/2023;8;Sim
+566;1338;Gestão de Projetos;Gestão;7;12/03/2023;9;Sim
+567;1328;Resolução de Problemas - MASP;Qualidade;8;22/03/2023;8;Sim
+568;541;LGPD e Segurança da Informação;Compliance;4;11/05/2023;7;Sim
+569;574;Indicadores de Produção (KPIs);Processos;2;29/07/2023;9;Sim
+570;1476;Manutenção Preventiva;Manutenção;8;23/11/2024;8;Sim
+571;1408;Excel para Análise de Dados;Dados e Tecnologia;6;05/10/2025;9;Sim
+572;1622;Indicadores de Produção (KPIs);Processos;4;03/07/2023;9;Sim
+573;1838;Lean Manufacturing;Processos;8;25/08/2023;10;Sim
+574;232;Sustentabilidade na Indústria;ESG;2;19/02/2023;10;Sim
+575;924;LGPD e Segurança da Informação;Compliance;6;28/03/2023;8;Sim
+576;564;Compliance Avançado;Compliance;4;16/10/2024;9;Sim
+577;1622;Power BI - Fundamentos;Dados e Tecnologia;8;10/11/2025;9;Sim
+578;1700;Sustentabilidade na Indústria;ESG;3;20/05/2023;8;Sim
+579;2416;Power BI - Modelagem de Dados;Dados e Tecnologia;8;03/03/2024;7;Sim
+580;331;Resolução de Problemas - MASP;Qualidade;9;23/01/2025;6;Não
+581;673;Gestão de Estoques;Logística;6;11/03/2024;7;Sim
+582;1153;FMEA - Análise de Riscos;Qualidade;8;05/02/2025;6;Não
+583;655;5S na Prática;Processos;4;08/06/2024;9;Sim
+584;489;Segurança em Máquinas e Equipamentos;Segurança;7;13/07/2025;6;Não
+585;2472;Compliance Avançado;Compliance;4;10/04/2025;10;Sim
+586;438;5S na Prática;Processos;4;14/02/2024;9;Sim
+587;1224;5S na Prática;Processos;4;13/09/2024;9;Sim
+588;2322;FMEA - Análise de Riscos;Qualidade;8;20/03/2024;8;Sim
+589;1270;Power BI - Fundamentos;Dados e Tecnologia;9;19/03/2024;9;Sim
+590;1592;NR-12 - Segurança no Trabalho;Segurança;6;26/07/2025;8;Sim
+591;2466;Lean Manufacturing;Processos;7;03/10/2025;9;Sim
+592;1018;Excel para Análise de Dados;Dados e Tecnologia;6;08/08/2023;7;Sim
+593;128;Gestão de Projetos;Gestão;10;13/04/2023;10;Sim
+594;1243;Comunicação Eficaz;Desenvolvimento Humano;2;20/02/2025;8;Sim
+595;654;SQL para Análise de Dados;Dados e Tecnologia;7;20/04/2023;7;Sim
+596;1528;Excel para Análise de Dados;Dados e Tecnologia;7;27/07/2024;7;Sim
+597;92;Segurança em Máquinas e Equipamentos;Segurança;7;13/03/2023;9;Sim
+598;839;SQL para Análise de Dados;Dados e Tecnologia;7;04/03/2023;8;Sim
+599;1952;Lean Manufacturing;Processos;9;30/01/2023;6;Não
+600;2375;Sustentabilidade na Indústria;ESG;5;13/07/2024;8;Sim
+601;2307;LGPD e Segurança da Informação;Compliance;4;10/05/2023;7;Sim
+602;1546;Power BI - Fundamentos;Dados e Tecnologia;7;18/03/2023;9;Sim
+603;1908;Liderança de Equipes;Liderança;9;25/12/2023;10;Sim
+604;259;FMEA - Análise de Riscos;Qualidade;8;30/07/2024;6;Não
+605;831;FMEA - Análise de Riscos;Qualidade;7;19/02/2023;9;Sim
+606;1835;Power BI - Fundamentos;Dados e Tecnologia;6;01/04/2023;10;Sim
+607;1784;Sustentabilidade na Indústria;ESG;4;27/09/2025;9;Sim
+608;1174;Manutenção Preventiva;Manutenção;6;01/07/2023;9;Sim
+609;1869;LGPD e Segurança da Informação;Compliance;2;02/12/2023;10;Sim
+610;2215;Indicadores de Produção (KPIs);Processos;6;18/10/2024;6;Não
+611;1421;Liderança de Equipes;Liderança;7;23/12/2023;6;Não
+612;1198;Indicadores de Produção (KPIs);Processos;4;09/10/2025;7;Sim
+613;1671;Manutenção Preventiva;Manutenção;9;03/06/2025;6;Não
+614;1470;Comunicação Eficaz;Desenvolvimento Humano;4;12/07/2025;6;Não
+615;673;Power BI - Modelagem de Dados;Dados e Tecnologia;6;04/12/2024;6;Não
+616;2453;NR-12 - Segurança no Trabalho;Segurança;8;23/11/2023;6;Não
+617;2350;Indicadores de Produção (KPIs);Processos;4;26/02/2024;7;Sim
+618;459;Compliance Avançado;Compliance;3;27/03/2023;9;Sim
+619;2358;Power BI - Fundamentos;Dados e Tecnologia;9;05/06/2024;7;Sim
+620;929;NR-12 - Segurança no Trabalho;Segurança;7;28/09/2025;9;Sim
+621;1530;Sustentabilidade na Indústria;ESG;2;19/03/2025;10;Sim
+622;1439;Liderança de Equipes;Liderança;8;06/08/2023;9;Sim
+623;1859;Indicadores de Produção (KPIs);Processos;4;21/01/2024;9;Sim
+624;442;LGPD e Segurança da Informação;Compliance;2;23/10/2023;7;Sim
+625;1256;Qualidade Automotiva;Qualidade;8;11/04/2025;8;Sim
+626;783;Power BI - Fundamentos;Dados e Tecnologia;9;03/02/2023;8;Sim
+627;496;5S na Prática;Processos;5;16/01/2024;9;Sim
+628;1854;SQL para Análise de Dados;Dados e Tecnologia;7;14/05/2025;9;Sim
+629;1651;Power BI - Fundamentos;Dados e Tecnologia;7;06/09/2024;7;Sim
+630;2416;LGPD e Segurança da Informação;Compliance;5;27/03/2023;8;Sim
+631;130;LGPD e Segurança da Informação;Compliance;4;16/10/2024;7;Sim
+632;1572;Sustentabilidade na Indústria;ESG;5;20/07/2023;10;Sim
+633;2405;Gestão de Projetos;Gestão;9;19/12/2024;10;Sim
+634;1557;Power BI - Modelagem de Dados;Dados e Tecnologia;8;25/09/2025;9;Sim
+635;356;LGPD e Segurança da Informação;Compliance;4;31/05/2024;10;Sim
+636;386;Comunicação Eficaz;Desenvolvimento Humano;4;16/02/2025;10;Sim
+637;989;Gestão de Projetos;Gestão;9;19/08/2025;7;Sim
+638;1849;5S na Prática;Processos;4;20/04/2025;7;Sim
+639;526;Resolução de Problemas - MASP;Qualidade;9;27/02/2023;8;Sim
+640;1898;FMEA - Análise de Riscos;Qualidade;8;05/03/2025;6;Não
+641;2195;Power BI - Modelagem de Dados;Dados e Tecnologia;7;02/06/2024;6;Não
+642;1851;Segurança em Máquinas e Equipamentos;Segurança;5;30/11/2023;8;Sim
+643;2463;NR-12 - Segurança no Trabalho;Segurança;8;23/05/2025;6;Não
+644;816;LGPD e Segurança da Informação;Compliance;4;22/09/2025;8;Sim
+645;1587;Lean Manufacturing;Processos;9;10/02/2025;8;Sim
+646;2391;LGPD e Segurança da Informação;Compliance;4;13/04/2024;9;Sim
+647;476;SQL para Análise de Dados;Dados e Tecnologia;9;03/12/2023;8;Sim
+648;2306;Power BI - Fundamentos;Dados e Tecnologia;9;16/06/2025;10;Sim
+649;1762;Power BI - Fundamentos;Dados e Tecnologia;8;24/01/2025;10;Sim
+650;1143;Liderança de Equipes;Liderança;8;14/05/2025;9;Sim
+651;358;FMEA - Análise de Riscos;Qualidade;7;02/01/2025;9;Sim
+652;564;SQL para Análise de Dados;Dados e Tecnologia;8;19/02/2023;7;Sim
+653;2337;Lean Manufacturing;Processos;5;07/02/2024;6;Não
+654;1078;LGPD e Segurança da Informação;Compliance;5;17/05/2023;9;Sim
+655;760;Resolução de Problemas - MASP;Qualidade;8;26/04/2025;6;Não
+656;1231;Indicadores de Produção (KPIs);Processos;4;11/03/2025;7;Sim
+657;246;Compliance Avançado;Compliance;5;25/01/2023;6;Não
+658;37;Segurança em Máquinas e Equipamentos;Segurança;7;08/10/2023;8;Sim
+659;999;LGPD e Segurança da Informação;Compliance;4;13/03/2024;10;Sim
+660;406;Lean Manufacturing;Processos;9;05/03/2025;9;Sim
+661;2218;Excel para Análise de Dados;Dados e Tecnologia;5;27/10/2023;10;Sim
+662;279;LGPD e Segurança da Informação;Compliance;2;29/05/2023;8;Sim
+663;1012;Liderança de Equipes;Liderança;10;10/01/2025;6;Não
+664;1769;Power BI - Modelagem de Dados;Dados e Tecnologia;7;18/10/2024;8;Sim
+665;114;5S na Prática;Processos;3;04/02/2025;7;Sim
+666;522;LGPD e Segurança da Informação;Compliance;5;09/11/2025;8;Sim
+667;645;Qualidade Automotiva;Qualidade;8;12/08/2024;9;Sim
+668;1710;Excel para Análise de Dados;Dados e Tecnologia;6;23/06/2023;7;Sim
+669;597;Power BI - Modelagem de Dados;Dados e Tecnologia;8;26/01/2025;8;Sim
+670;1399;Segurança em Máquinas e Equipamentos;Segurança;7;31/10/2024;8;Sim
+671;1925;Compliance Avançado;Compliance;2;25/09/2025;6;Não
+672;2295;Gestão de Projetos;Gestão;9;09/10/2023;9;Sim
+673;373;LGPD e Segurança da Informação;Compliance;3;02/12/2024;8;Sim
+674;1099;FMEA - Análise de Riscos;Qualidade;8;14/08/2024;10;Sim
+675;934;NR-12 - Segurança no Trabalho;Segurança;9;25/10/2024;10;Sim
+676;1255;5S na Prática;Processos;3;17/11/2024;7;Sim
+677;1686;FMEA - Análise de Riscos;Qualidade;7;24/06/2024;10;Sim
+678;571;Segurança em Máquinas e Equipamentos;Segurança;5;25/01/2024;7;Sim
+679;1481;Sustentabilidade na Indústria;ESG;4;19/10/2024;10;Sim
+680;481;Segurança em Máquinas e Equipamentos;Segurança;7;20/05/2024;7;Sim
+681;1382;Lean Manufacturing;Processos;7;14/10/2025;6;Não
+682;2328;Comunicação Eficaz;Desenvolvimento Humano;5;30/11/2024;6;Não
+683;2483;Excel para Análise de Dados;Dados e Tecnologia;7;01/06/2024;9;Sim
+684;1611;Power BI - Fundamentos;Dados e Tecnologia;9;17/05/2023;7;Sim
+685;1044;LGPD e Segurança da Informação;Compliance;5;20/07/2025;7;Sim
+686;2094;Resolução de Problemas - MASP;Qualidade;7;11/05/2025;8;Sim
+687;209;Liderança de Equipes;Liderança;7;29/09/2025;6;Não
+688;490;Indicadores de Produção (KPIs);Processos;3;06/01/2024;10;Sim
+689;224;Power BI - Modelagem de Dados;Dados e Tecnologia;8;24/05/2023;9;Sim
+690;393;Liderança de Equipes;Liderança;9;24/02/2024;10;Sim
+691;2321;Power BI - Modelagem de Dados;Dados e Tecnologia;10;21/01/2023;10;Sim
+692;1165;Liderança de Equipes;Liderança;10;07/05/2024;8;Sim
+693;2473;Resolução de Problemas - MASP;Qualidade;9;30/06/2024;6;Não
+694;95;Sustentabilidade na Indústria;ESG;4;10/10/2024;9;Sim
+695;704;Gestão de Estoques;Logística;6;21/02/2024;7;Sim
+696;2340;Gestão de Projetos;Gestão;8;06/07/2024;9;Sim
+697;511;SQL para Análise de Dados;Dados e Tecnologia;8;19/05/2024;8;Sim
+698;679;Lean Manufacturing;Processos;7;27/03/2024;7;Sim
+699;13;Qualidade Automotiva;Qualidade;6;23/09/2024;6;Não
+700;1828;5S na Prática;Processos;5;20/04/2024;6;Não
+701;336;Liderança de Equipes;Liderança;6;28/06/2025;10;Sim
+702;1558;Power BI - Fundamentos;Dados e Tecnologia;9;10/07/2024;7;Sim
+703;2014;Liderança de Equipes;Liderança;7;02/12/2024;10;Sim
+704;1812;Gestão de Projetos;Gestão;9;25/02/2024;6;Não
+705;317;Gestão de Projetos;Gestão;8;12/02/2025;7;Sim
+706;1447;Gestão de Estoques;Logística;7;15/07/2024;9;Sim
+707;1191;Qualidade Automotiva;Qualidade;7;16/02/2025;6;Não
+708;2308;Qualidade Automotiva;Qualidade;7;13/05/2023;6;Não
+709;90;Gestão de Estoques;Logística;6;07/12/2024;8;Sim
+710;1825;Liderança de Equipes;Liderança;8;03/07/2023;7;Sim
+711;1427;Qualidade Automotiva;Qualidade;6;05/07/2024;9;Sim
+712;691;Qualidade Automotiva;Qualidade;11;05/02/2024;8;Sim
+713;1563;Manutenção Preventiva;Manutenção;8;09/04/2023;7;Sim
+714;379;Gestão de Projetos;Gestão;8;13/04/2023;9;Sim
+715;2152;FMEA - Análise de Riscos;Qualidade;8;16/07/2025;8;Sim
+716;762;Qualidade Automotiva;Qualidade;8;18/04/2025;9;Sim
+717;2133;Excel para Análise de Dados;Dados e Tecnologia;7;19/04/2024;7;Sim
+718;721;Segurança em Máquinas e Equipamentos;Segurança;5;21/08/2025;6;Não
+719;688;Qualidade Automotiva;Qualidade;8;05/02/2023;6;Não
+720;276;SQL para Análise de Dados;Dados e Tecnologia;7;05/07/2024;10;Sim
+721;733;Sustentabilidade na Indústria;ESG;4;12/09/2023;10;Sim
+722;733;Indicadores de Produção (KPIs);Processos;3;18/01/2024;8;Sim
+723;36;NR-12 - Segurança no Trabalho;Segurança;8;18/12/2023;9;Sim
+724;2067;Power BI - Modelagem de Dados;Dados e Tecnologia;7;17/03/2025;9;Sim
+725;199;LGPD e Segurança da Informação;Compliance;4;16/11/2023;6;Não
+726;1505;Resolução de Problemas - MASP;Qualidade;7;25/07/2024;10;Sim
+727;1864;Lean Manufacturing;Processos;8;14/08/2023;9;Sim
+728;174;Excel para Análise de Dados;Dados e Tecnologia;5;11/02/2025;7;Sim
+729;1177;Comunicação Eficaz;Desenvolvimento Humano;4;30/09/2025;6;Não
+730;1655;Compliance Avançado;Compliance;3;13/08/2025;10;Sim
+731;2129;Manutenção Preventiva;Manutenção;8;09/04/2025;10;Sim
+732;2061;LGPD e Segurança da Informação;Compliance;3;16/09/2023;6;Não
+733;848;Excel para Análise de Dados;Dados e Tecnologia;6;22/01/2025;10;Sim
+734;1568;Gestão de Estoques;Logística;6;05/09/2024;10;Sim
+735;1289;LGPD e Segurança da Informação;Compliance;4;11/02/2024;7;Sim
+736;603;Comunicação Eficaz;Desenvolvimento Humano;3;14/10/2023;10;Sim
+737;1237;Gestão de Estoques;Logística;7;15/05/2024;9;Sim
+738;1036;LGPD e Segurança da Informação;Compliance;6;28/03/2025;9;Sim
+739;1906;Manutenção Preventiva;Manutenção;7;24/02/2024;7;Sim
+740;597;SQL para Análise de Dados;Dados e Tecnologia;8;28/08/2024;8;Sim
+741;1436;Comunicação Eficaz;Desenvolvimento Humano;6;02/03/2025;6;Não
+742;1205;Manutenção Preventiva;Manutenção;7;15/11/2025;8;Sim
+743;166;LGPD e Segurança da Informação;Compliance;4;19/05/2023;10;Sim
+744;680;Power BI - Fundamentos;Dados e Tecnologia;9;27/07/2023;9;Sim
+745;2301;FMEA - Análise de Riscos;Qualidade;9;03/05/2023;10;Sim
+746;99;Comunicação Eficaz;Desenvolvimento Humano;4;06/04/2025;9;Sim
+747;1886;Manutenção Preventiva;Manutenção;8;30/10/2024;8;Sim
+748;506;Comunicação Eficaz;Desenvolvimento Humano;4;25/09/2025;8;Sim
+749;2106;Power BI - Modelagem de Dados;Dados e Tecnologia;10;02/11/2025;6;Não
+750;1548;NR-12 - Segurança no Trabalho;Segurança;9;19/06/2025;10;Sim
+751;1095;Indicadores de Produção (KPIs);Processos;4;19/10/2023;9;Sim
+752;1130;Gestão de Estoques;Logística;5;27/03/2024;7;Sim
+753;1241;Power BI - Fundamentos;Dados e Tecnologia;8;30/09/2023;7;Sim
+754;622;Liderança de Equipes;Liderança;9;06/06/2024;10;Sim
+755;863;Power BI - Fundamentos;Dados e Tecnologia;8;16/05/2023;10;Sim
+756;271;Qualidade Automotiva;Qualidade;8;17/08/2025;8;Sim
+757;679;LGPD e Segurança da Informação;Compliance;5;22/08/2023;10;Sim
+758;1525;LGPD e Segurança da Informação;Compliance;5;12/06/2024;10;Sim
+759;2245;NR-12 - Segurança no Trabalho;Segurança;7;30/10/2024;7;Sim
+760;2416;Compliance Avançado;Compliance;4;25/07/2024;6;Não
+761;1005;Qualidade Automotiva;Qualidade;7;15/02/2023;8;Sim
+762;1232;LGPD e Segurança da Informação;Compliance;4;08/04/2025;10;Sim
+763;2424;Segurança em Máquinas e Equipamentos;Segurança;6;11/06/2024;10;Sim
+764;897;Qualidade Automotiva;Qualidade;8;08/08/2025;7;Sim
+765;404;Sustentabilidade na Indústria;ESG;3;01/11/2025;7;Sim
+766;1357;Segurança em Máquinas e Equipamentos;Segurança;7;16/06/2023;8;Sim
+767;1971;Excel para Análise de Dados;Dados e Tecnologia;6;04/10/2024;6;Não
+768;1771;Indicadores de Produção (KPIs);Processos;4;28/04/2025;9;Sim
+769;126;NR-12 - Segurança no Trabalho;Segurança;9;28/01/2025;8;Sim
+770;2015;Gestão de Estoques;Logística;6;14/03/2024;7;Sim
+771;964;Segurança em Máquinas e Equipamentos;Segurança;6;13/05/2024;9;Sim
+772;1340;Resolução de Problemas - MASP;Qualidade;8;10/02/2025;8;Sim
+773;413;Excel para Análise de Dados;Dados e Tecnologia;6;18/06/2023;7;Sim
+774;2018;Excel para Análise de Dados;Dados e Tecnologia;6;08/11/2023;10;Sim
+775;9;LGPD e Segurança da Informação;Compliance;5;30/12/2023;7;Sim
+776;1464;Resolução de Problemas - MASP;Qualidade;8;29/06/2023;10;Sim
+777;1269;NR-12 - Segurança no Trabalho;Segurança;9;24/07/2023;10;Sim
+778;1;5S na Prática;Processos;4;15/12/2023;6;Não
+779;2009;SQL para Análise de Dados;Dados e Tecnologia;7;01/07/2024;9;Sim
+780;1166;Indicadores de Produção (KPIs);Processos;3;14/05/2023;10;Sim
+781;1065;Lean Manufacturing;Processos;7;16/07/2023;8;Sim
+782;1612;NR-12 - Segurança no Trabalho;Segurança;8;30/11/2023;6;Não
+783;1854;Manutenção Preventiva;Manutenção;7;08/11/2025;6;Não
+784;1713;Qualidade Automotiva;Qualidade;9;25/09/2024;7;Sim
+785;863;Qualidade Automotiva;Qualidade;8;02/08/2025;7;Sim
+786;2408;SQL para Análise de Dados;Dados e Tecnologia;8;30/10/2023;9;Sim
+787;1839;Indicadores de Produção (KPIs);Processos;4;02/11/2023;7;Sim
+788;1311;Resolução de Problemas - MASP;Qualidade;7;04/05/2024;6;Não
+789;1784;Liderança de Equipes;Liderança;9;09/09/2023;8;Sim
+790;2408;Segurança em Máquinas e Equipamentos;Segurança;5;05/03/2024;6;Não
+791;139;Manutenção Preventiva;Manutenção;7;17/11/2023;10;Sim
+792;1033;Gestão de Estoques;Logística;7;18/01/2024;8;Sim
+793;1899;Gestão de Estoques;Logística;4;24/10/2024;9;Sim
+794;1730;NR-12 - Segurança no Trabalho;Segurança;9;12/01/2024;7;Sim
+795;673;FMEA - Análise de Riscos;Qualidade;10;01/05/2025;8;Sim
+796;173;Indicadores de Produção (KPIs);Processos;5;06/05/2024;10;Sim
+797;2029;FMEA - Análise de Riscos;Qualidade;8;19/02/2024;10;Sim
+798;1478;NR-12 - Segurança no Trabalho;Segurança;7;02/02/2025;10;Sim
+799;429;LGPD e Segurança da Informação;Compliance;4;23/10/2025;9;Sim
+800;2069;FMEA - Análise de Riscos;Qualidade;9;11/03/2025;6;Não
+801;2419;Gestão de Projetos;Gestão;6;07/02/2024;9;Sim
+802;1864;Resolução de Problemas - MASP;Qualidade;9;17/08/2024;10;Sim
+803;1870;Power BI - Modelagem de Dados;Dados e Tecnologia;7;05/08/2024;6;Não
+804;258;LGPD e Segurança da Informação;Compliance;5;04/05/2025;6;Não
+805;2494;Resolução de Problemas - MASP;Qualidade;10;17/04/2024;6;Não
+806;1085;Segurança em Máquinas e Equipamentos;Segurança;5;21/03/2023;10;Sim
+807;2374;FMEA - Análise de Riscos;Qualidade;8;19/03/2025;9;Sim
+808;1841;Qualidade Automotiva;Qualidade;9;24/03/2025;9;Sim
+809;196;Excel para Análise de Dados;Dados e Tecnologia;4;14/07/2024;7;Sim
+810;67;Compliance Avançado;Compliance;4;19/09/2024;7;Sim
+811;210;LGPD e Segurança da Informação;Compliance;3;13/03/2024;10;Sim
+812;962;Gestão de Estoques;Logística;6;03/11/2024;8;Sim
+813;821;Power BI - Fundamentos;Dados e Tecnologia;9;29/05/2025;9;Sim
+814;85;SQL para Análise de Dados;Dados e Tecnologia;9;23/09/2023;10;Sim
+815;1058;Lean Manufacturing;Processos;8;21/08/2024;6;Não
+816;836;Lean Manufacturing;Processos;7;10/01/2025;9;Sim
+817;1183;Segurança em Máquinas e Equipamentos;Segurança;7;21/05/2023;8;Sim
+818;14;Qualidade Automotiva;Qualidade;8;16/05/2023;8;Sim
+819;1107;Lean Manufacturing;Processos;8;21/08/2023;9;Sim
+820;2190;Comunicação Eficaz;Desenvolvimento Humano;3;12/11/2025;7;Sim
+821;1140;Excel para Análise de Dados;Dados e Tecnologia;6;30/12/2024;9;Sim
+822;776;Sustentabilidade na Indústria;ESG;3;27/05/2024;9;Sim
+823;354;Excel para Análise de Dados;Dados e Tecnologia;6;29/11/2023;9;Sim
+824;2191;5S na Prática;Processos;4;07/09/2025;6;Não
+825;1440;Power BI - Fundamentos;Dados e Tecnologia;9;27/11/2024;8;Sim
+826;2099;Gestão de Estoques;Logística;5;10/03/2024;6;Não
+827;1981;Resolução de Problemas - MASP;Qualidade;10;18/05/2023;6;Não
+828;2025;Sustentabilidade na Indústria;ESG;4;26/07/2025;8;Sim
+829;1511;5S na Prática;Processos;5;27/03/2023;9;Sim
+830;71;Manutenção Preventiva;Manutenção;8;24/11/2024;10;Sim
+831;31;NR-12 - Segurança no Trabalho;Segurança;10;07/08/2025;8;Sim
+832;2300;SQL para Análise de Dados;Dados e Tecnologia;9;06/10/2023;10;Sim
+833;2268;Sustentabilidade na Indústria;ESG;5;28/11/2024;9;Sim
+834;1299;Qualidade Automotiva;Qualidade;9;01/10/2024;7;Sim
+835;1744;Segurança em Máquinas e Equipamentos;Segurança;6;21/03/2023;10;Sim
+836;561;FMEA - Análise de Riscos;Qualidade;8;16/02/2025;6;Não
+837;1150;NR-12 - Segurança no Trabalho;Segurança;11;23/04/2025;9;Sim
+838;2041;Segurança em Máquinas e Equipamentos;Segurança;6;06/09/2024;9;Sim
+839;108;Segurança em Máquinas e Equipamentos;Segurança;6;02/11/2024;9;Sim
+840;2151;Gestão de Projetos;Gestão;8;25/07/2023;8;Sim
+841;390;FMEA - Análise de Riscos;Qualidade;8;14/11/2024;7;Sim
+842;2385;Excel para Análise de Dados;Dados e Tecnologia;6;19/04/2024;10;Sim
+843;1276;Sustentabilidade na Indústria;ESG;4;13/06/2023;7;Sim
+844;2237;Segurança em Máquinas e Equipamentos;Segurança;5;01/09/2024;8;Sim
+845;1654;Power BI - Modelagem de Dados;Dados e Tecnologia;9;30/09/2024;9;Sim
+846;1103;Power BI - Modelagem de Dados;Dados e Tecnologia;7;08/10/2023;6;Não
+847;2410;Power BI - Fundamentos;Dados e Tecnologia;8;07/08/2023;6;Não
+848;1663;Sustentabilidade na Indústria;ESG;4;07/08/2023;6;Não
+849;2421;Sustentabilidade na Indústria;ESG;5;22/05/2024;6;Não
+850;2331;SQL para Análise de Dados;Dados e Tecnologia;8;04/02/2023;7;Sim
+851;519;Lean Manufacturing;Processos;8;09/11/2025;6;Não
+852;1120;Resolução de Problemas - MASP;Qualidade;9;20/01/2024;6;Não
+853;975;Power BI - Modelagem de Dados;Dados e Tecnologia;8;30/05/2025;7;Sim
+854;2162;Segurança em Máquinas e Equipamentos;Segurança;7;06/12/2024;10;Sim
+855;2420;Liderança de Equipes;Liderança;8;12/08/2024;7;Sim
+856;1722;FMEA - Análise de Riscos;Qualidade;9;16/10/2025;9;Sim
+857;470;Gestão de Estoques;Logística;6;27/01/2024;7;Sim
+858;2377;SQL para Análise de Dados;Dados e Tecnologia;6;24/05/2024;6;Não
+859;165;Qualidade Automotiva;Qualidade;8;26/05/2024;9;Sim
+860;545;5S na Prática;Processos;2;20/07/2024;8;Sim
+861;2354;Power BI - Fundamentos;Dados e Tecnologia;8;06/03/2024;6;Não
+862;439;NR-12 - Segurança no Trabalho;Segurança;6;27/02/2024;7;Sim
+863;603;SQL para Análise de Dados;Dados e Tecnologia;8;25/01/2025;8;Sim
+864;1127;Comunicação Eficaz;Desenvolvimento Humano;5;17/02/2024;8;Sim
+865;598;5S na Prática;Processos;3;08/03/2025;10;Sim
+866;995;LGPD e Segurança da Informação;Compliance;6;28/09/2025;9;Sim
+867;1792;Power BI - Modelagem de Dados;Dados e Tecnologia;9;31/05/2024;8;Sim
+868;245;Comunicação Eficaz;Desenvolvimento Humano;4;15/08/2024;9;Sim
+869;453;Segurança em Máquinas e Equipamentos;Segurança;6;16/10/2023;9;Sim
+870;1939;Compliance Avançado;Compliance;5;14/05/2023;7;Sim
+871;1425;Segurança em Máquinas e Equipamentos;Segurança;5;04/04/2024;7;Sim
+872;1954;Gestão de Estoques;Logística;6;06/07/2024;6;Não
+873;904;Comunicação Eficaz;Desenvolvimento Humano;5;01/10/2023;7;Sim
+874;897;Sustentabilidade na Indústria;ESG;4;09/11/2025;9;Sim
+875;593;SQL para Análise de Dados;Dados e Tecnologia;8;02/07/2024;8;Sim
+876;1114;Compliance Avançado;Compliance;3;27/09/2024;9;Sim
+877;84;Excel para Análise de Dados;Dados e Tecnologia;6;08/08/2023;10;Sim
+878;2278;Gestão de Projetos;Gestão;9;10/01/2024;10;Sim
+879;2165;Power BI - Fundamentos;Dados e Tecnologia;9;02/11/2023;9;Sim
+880;2269;Liderança de Equipes;Liderança;8;29/11/2024;9;Sim
+881;793;Lean Manufacturing;Processos;8;11/08/2023;8;Sim
+882;1114;Resolução de Problemas - MASP;Qualidade;6;13/02/2024;7;Sim
+883;2465;Resolução de Problemas - MASP;Qualidade;9;31/12/2024;8;Sim
+884;1004;NR-12 - Segurança no Trabalho;Segurança;9;04/04/2023;6;Não
+885;1462;LGPD e Segurança da Informação;Compliance;3;08/05/2024;10;Sim
+886;2304;Power BI - Fundamentos;Dados e Tecnologia;8;06/06/2023;8;Sim
+887;562;Qualidade Automotiva;Qualidade;8;21/04/2025;10;Sim
+888;298;SQL para Análise de Dados;Dados e Tecnologia;7;22/06/2025;6;Não
+889;905;5S na Prática;Processos;4;23/03/2024;6;Não
+890;2407;Liderança de Equipes;Liderança;8;04/09/2023;8;Sim
+891;2412;Comunicação Eficaz;Desenvolvimento Humano;6;04/03/2024;9;Sim
+892;384;FMEA - Análise de Riscos;Qualidade;9;08/05/2024;10;Sim
+893;1135;Sustentabilidade na Indústria;ESG;3;09/12/2023;8;Sim
+894;2006;5S na Prática;Processos;3;23/04/2025;6;Não
+895;410;Excel para Análise de Dados;Dados e Tecnologia;4;28/10/2025;9;Sim
+896;1750;Manutenção Preventiva;Manutenção;7;31/12/2024;8;Sim
+897;2279;Lean Manufacturing;Processos;8;25/02/2023;10;Sim
+898;1128;5S na Prática;Processos;2;19/12/2023;7;Sim
+899;960;Power BI - Modelagem de Dados;Dados e Tecnologia;8;03/01/2024;8;Sim
+900;1888;Power BI - Modelagem de Dados;Dados e Tecnologia;9;09/07/2025;9;Sim
+901;551;Power BI - Modelagem de Dados;Dados e Tecnologia;8;30/08/2023;10;Sim
+902;1228;Liderança de Equipes;Liderança;6;12/11/2023;6;Não
+903;652;LGPD e Segurança da Informação;Compliance;5;13/02/2025;10;Sim
+904;1722;SQL para Análise de Dados;Dados e Tecnologia;8;23/06/2023;9;Sim
+905;868;Excel para Análise de Dados;Dados e Tecnologia;5;11/11/2023;6;Não
+906;681;FMEA - Análise de Riscos;Qualidade;9;06/11/2024;10;Sim
+907;645;Gestão de Projetos;Gestão;9;17/03/2024;7;Sim
+908;1824;FMEA - Análise de Riscos;Qualidade;8;08/10/2024;6;Não
+909;878;Power BI - Fundamentos;Dados e Tecnologia;7;06/02/2024;7;Sim
+910;373;Resolução de Problemas - MASP;Qualidade;9;25/08/2023;6;Não
+911;520;Power BI - Modelagem de Dados;Dados e Tecnologia;8;15/04/2024;6;Não
+912;2295;LGPD e Segurança da Informação;Compliance;3;19/03/2025;7;Sim
+913;2379;Indicadores de Produção (KPIs);Processos;3;19/04/2023;6;Não
+914;518;Qualidade Automotiva;Qualidade;8;14/04/2023;8;Sim
+915;2486;Sustentabilidade na Indústria;ESG;4;01/06/2023;10;Sim
+916;2202;Excel para Análise de Dados;Dados e Tecnologia;7;15/06/2024;6;Não
+917;2249;Indicadores de Produção (KPIs);Processos;5;01/01/2024;6;Não
+918;573;Qualidade Automotiva;Qualidade;8;03/07/2023;7;Sim
+919;1812;Excel para Análise de Dados;Dados e Tecnologia;6;14/05/2025;7;Sim
+920;1319;Comunicação Eficaz;Desenvolvimento Humano;3;04/12/2023;9;Sim
+921;1384;Power BI - Fundamentos;Dados e Tecnologia;8;09/03/2023;7;Sim
+922;100;Power BI - Fundamentos;Dados e Tecnologia;6;21/06/2023;9;Sim
+923;2400;Excel para Análise de Dados;Dados e Tecnologia;6;19/06/2023;8;Sim
+924;1799;Sustentabilidade na Indústria;ESG;3;30/01/2025;7;Sim
+925;2478;Power BI - Fundamentos;Dados e Tecnologia;9;03/11/2023;9;Sim
+926;2065;Segurança em Máquinas e Equipamentos;Segurança;6;21/08/2024;6;Não
+927;349;Sustentabilidade na Indústria;ESG;3;30/10/2023;9;Sim
+928;2012;Compliance Avançado;Compliance;3;06/06/2023;10;Sim
+929;1184;Compliance Avançado;Compliance;4;28/03/2023;8;Sim
+930;1915;Power BI - Fundamentos;Dados e Tecnologia;9;01/04/2023;6;Não
+931;12;FMEA - Análise de Riscos;Qualidade;7;18/05/2024;7;Sim
+932;2114;FMEA - Análise de Riscos;Qualidade;9;04/11/2023;9;Sim
+933;2307;SQL para Análise de Dados;Dados e Tecnologia;6;27/04/2024;7;Sim
+934;1318;Manutenção Preventiva;Manutenção;9;11/04/2023;8;Sim
+935;698;Resolução de Problemas - MASP;Qualidade;8;07/02/2025;8;Sim
+936;1925;Power BI - Modelagem de Dados;Dados e Tecnologia;7;12/04/2025;10;Sim
+937;1681;Gestão de Projetos;Gestão;7;31/07/2025;6;Não
+938;2154;Lean Manufacturing;Processos;7;15/09/2023;8;Sim
+939;1097;Power BI - Modelagem de Dados;Dados e Tecnologia;9;08/09/2023;6;Não
+940;2277;Compliance Avançado;Compliance;3;11/01/2023;8;Sim
+941;1060;Lean Manufacturing;Processos;6;28/08/2025;8;Sim
+942;1549;5S na Prática;Processos;4;12/05/2023;7;Sim
+943;993;Indicadores de Produção (KPIs);Processos;5;15/05/2023;7;Sim
+944;700;Compliance Avançado;Compliance;5;21/09/2024;8;Sim
+945;650;Power BI - Fundamentos;Dados e Tecnologia;9;12/05/2024;6;Não
+946;2165;Liderança de Equipes;Liderança;7;14/03/2024;6;Não
+947;1032;Excel para Análise de Dados;Dados e Tecnologia;7;04/08/2025;10;Sim
+948;1597;Lean Manufacturing;Processos;7;27/12/2024;7;Sim
+949;1531;Segurança em Máquinas e Equipamentos;Segurança;7;28/03/2023;10;Sim
+950;1512;NR-12 - Segurança no Trabalho;Segurança;10;18/01/2024;8;Sim
+951;96;Excel para Análise de Dados;Dados e Tecnologia;5;20/08/2025;6;Não
+952;1191;Compliance Avançado;Compliance;5;31/10/2025;9;Sim
+953;93;Qualidade Automotiva;Qualidade;7;12/08/2023;7;Sim
+954;731;FMEA - Análise de Riscos;Qualidade;9;10/11/2024;7;Sim
+955;550;Comunicação Eficaz;Desenvolvimento Humano;4;07/05/2023;6;Não
+956;236;Segurança em Máquinas e Equipamentos;Segurança;5;04/05/2024;10;Sim
+957;886;5S na Prática;Processos;4;28/12/2024;8;Sim
+958;501;Gestão de Estoques;Logística;7;30/03/2024;8;Sim
+959;419;Excel para Análise de Dados;Dados e Tecnologia;6;13/07/2023;8;Sim
+960;507;Sustentabilidade na Indústria;ESG;3;09/04/2023;6;Não
+961;814;Qualidade Automotiva;Qualidade;8;07/07/2023;10;Sim
+962;1659;NR-12 - Segurança no Trabalho;Segurança;8;07/04/2024;9;Sim
+963;1666;Power BI - Modelagem de Dados;Dados e Tecnologia;10;07/06/2023;7;Sim
+964;2069;LGPD e Segurança da Informação;Compliance;3;01/11/2024;10;Sim
+965;391;Comunicação Eficaz;Desenvolvimento Humano;5;22/10/2025;6;Não
+966;2149;Power BI - Fundamentos;Dados e Tecnologia;7;22/01/2023;9;Sim
+967;855;Power BI - Fundamentos;Dados e Tecnologia;7;02/03/2023;8;Sim
+968;2252;Indicadores de Produção (KPIs);Processos;4;27/01/2023;8;Sim
+969;1546;NR-12 - Segurança no Trabalho;Segurança;7;25/08/2025;9;Sim
+970;2442;SQL para Análise de Dados;Dados e Tecnologia;7;30/04/2025;8;Sim
+971;876;Gestão de Estoques;Logística;5;23/01/2025;8;Sim
+972;313;Segurança em Máquinas e Equipamentos;Segurança;5;26/05/2023;9;Sim
+973;2155;Resolução de Problemas - MASP;Qualidade;9;10/08/2024;8;Sim
+974;2171;LGPD e Segurança da Informação;Compliance;5;03/12/2024;7;Sim
+975;2403;Indicadores de Produção (KPIs);Processos;5;14/04/2025;8;Sim
+976;884;Gestão de Projetos;Gestão;10;01/11/2025;8;Sim
+977;984;Comunicação Eficaz;Desenvolvimento Humano;3;17/07/2024;8;Sim
+978;150;Segurança em Máquinas e Equipamentos;Segurança;7;24/09/2023;10;Sim
+979;1669;Power BI - Modelagem de Dados;Dados e Tecnologia;7;21/01/2025;9;Sim
+980;2017;Gestão de Estoques;Logística;5;27/05/2025;7;Sim
+981;190;Compliance Avançado;Compliance;4;16/07/2023;10;Sim
+982;74;Power BI - Modelagem de Dados;Dados e Tecnologia;8;31/01/2024;9;Sim
+983;227;Compliance Avançado;Compliance;3;21/02/2024;8;Sim
+984;112;Gestão de Estoques;Logística;7;12/11/2023;8;Sim
+985;298;NR-12 - Segurança no Trabalho;Segurança;9;11/03/2024;9;Sim
+986;1395;Manutenção Preventiva;Manutenção;8;17/04/2023;6;Não
+987;2086;Sustentabilidade na Indústria;ESG;4;11/01/2024;6;Não
+988;1988;Liderança de Equipes;Liderança;8;20/10/2023;8;Sim
+989;2149;FMEA - Análise de Riscos;Qualidade;8;17/08/2024;7;Sim
+990;2272;Power BI - Fundamentos;Dados e Tecnologia;8;05/07/2025;6;Não
+991;1404;Segurança em Máquinas e Equipamentos;Segurança;5;01/05/2024;8;Sim
+992;2166;Indicadores de Produção (KPIs);Processos;4;14/04/2025;8;Sim
+993;958;Manutenção Preventiva;Manutenção;9;12/09/2023;8;Sim
+994;74;Gestão de Projetos;Gestão;8;08/04/2023;10;Sim
+995;2313;Resolução de Problemas - MASP;Qualidade;8;13/05/2023;6;Não
+996;65;Comunicação Eficaz;Desenvolvimento Humano;3;06/06/2024;10;Sim
+997;679;Gestão de Estoques;Logística;6;11/05/2025;9;Sim
+998;1215;Sustentabilidade na Indústria;ESG;3;23/07/2025;7;Sim
+999;2139;Segurança em Máquinas e Equipamentos;Segurança;5;25/10/2023;10;Sim
+1000;2330;Qualidade Automotiva;Qualidade;8;28/10/2023;10;Sim
